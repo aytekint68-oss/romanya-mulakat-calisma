@@ -276,7 +276,7 @@
       <div class="brand-title">
         <span class="brand-main">ROMANYA KONSOLOSLUĞU</span>
         <span class="brand-sep">-</span>
-        <span class="brand-sub">RUMENCE MÜLAKAT VE YEMİN ASİSTANI <small style="opacity:.75;font-weight:400;">(v3.20)</small></span>
+        <span class="brand-sub">RUMENCE MÜLAKAT VE YEMİN ASİSTANI <small style="opacity:.75;font-weight:400;">(v3.21)</small></span>
       </div>
     </div>
   </div>
@@ -330,7 +330,7 @@
 
     <div class="panel detail-panel" id="detailPanel">
       <div class="detail-top-bar">
-        <div class="cat-tag" id="detailCat">#1 / 390 • Kategori</div>
+        <div class="cat-tag" id="detailCat">#1 / 438 • Kategori</div>
         <div class="nav-arrows">
           <button type="button" class="btn btn-navy btn-sm" onclick="stepQuestion(-1)">⬅ Önceki</button>
           <button type="button" class="btn btn-navy btn-sm" onclick="stepQuestion(1)">Sonraki ➡</button>
@@ -369,7 +369,7 @@
       </div>
 
       <!-- PC ve Mobilde Soru-Cevap Paneli Altında İlerleme Durumu -->
-      <div class="progress-box" id="progressBadge">İlerleme: 0 / 390 (%0)</div>
+      <div class="progress-box" id="progressBadge">İlerleme: 0 / 438 (%0)</div>
     </div>
   </div>
 </div>
@@ -520,6 +520,14 @@ const SORULAR = [
   ["1. Tanışma ve Kişisel Bilgiler", "Unde locuiește?", "Nerede yaşıyor?", "Locuiește în Istanbul.", "İstanbul’da yaşıyor."],
   ["1. Tanışma ve Kişisel Bilgiler", "Unde mergeți?", "Nereye gidersiniz?", "Mergem la plimbare sau în parc.", "Gezintiye ya da parka gideriz."],
   ["1. Tanışma ve Kişisel Bilgiler", "Vă place Istanbulul?", "İstanbul’u seviyor musunuz?", "Da, îmi place, dar este foarte aglomerat.", "Evet seviyorum ama çok kalabalık."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Care este numărul dumneavoastră de telefon?", "Telefon numaranız nedir?", "Numărul meu de telefon este [Telefon Numaranız].", "Telefon numaram [Telefon Numaranız]."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Care este culoarea ochilor dumneavoastră?", "Göz renginiz nedir?", "Albastru, verde, maro, negru.", "Mavi, yeşil, kahverengi, siyah."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Cât de înaltă sunteți?", "Boyunuz kaç?", "Am un metru și cincizeci și trei de centimetri.", "Bir metre elli üç santimetreyim."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Descrieți orașul în care locuiți.", "Yaşadığınız şehri anlatın.", "Locuiesc în Ankara, care este capitala Turciei.", "Türkiye’nin başkenti olan Ankara’da yaşıyorum."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Ce culoare are părul dumneavoastră?", "Saçınızın rengi nedir?", "Am părul șaten / negru / blond / castaniu / cărunt.", "Saçım kumral / siyah / sarı / kestane rengi / kırlaşmış."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Ce greutate aveți?", "Kilonuz kaç?", "Am șaizeci și patru de kilograme.", "Altmış dört kiloyum."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Câte kilograme ai?", "Kaç kilosun?", "Am șaizeci și patru de kilograme.", "Altmış dört kiloyum."],
+  ["1. Tanışma ve Kişisel Bilgiler", "Câte kilograme aveți?", "Kaç kilosunuz?", "Am șaizeci și patru de kilograme.", "Altmış dört kiloyum."],
 
   ["2. Doğum ve Memleket", "Care este data nașterii?", "Doğum tarihiniz nedir?", "Data mea de naștere este [Gün] [Ay] [Yıl].", "Doğum tarihim [Gün] [Ay] [Yıl]."],
   ["2. Doğum ve Memleket", "Când v-ați născut?", "Ne zaman doğdunuz?", "M-am născut pe [Gün] [Ay] [Yıl].", "[Gün] [Ay] [Yıl] tarihinde doğdum."],
@@ -530,6 +538,7 @@ const SORULAR = [
   ["2. Doğum ve Memleket", "De ce naționalitate sunteți?", "Uyruğunuz nedir?", "Sunt cetățean turc.", "Türk vatandaşıyım."],
   ["2. Doğum ve Memleket", "Când e ziua dumneavoastră?", "Doğum gününüz ne zaman?", "Ziua mea este în luna martie.", "Doğum günüm mart ayında."],
   ["2. Doğum ve Memleket", "În ce oraș v-ați născut?", "Hangi şehirde doğdunuz?", "M-am născut în Istanbul, un oraș foarte mare.", "İstanbul’da doğdum, çok büyük bir şehir."],
+  ["2. Doğum ve Memleket", "Când este data dumneavoastră de naștere?", "Doğum tarihiniz nedir?", "Data mea de naștere este treizeci august o mie nouă sute șaizeci și șase.", "Doğum tarihim otuz Ağustos bin dokuz yüz altmış altı."],
 
   ["3. Aile ve Ebeveynler", "Cum îi cheamă pe părinții dumneavoastră?", "Ebeveynlerinizin adları nedir?", "Pe tatăl meu îl cheamă [Baba Adı], iar pe mama mea o cheamă [Anne Adı].", "Babamın adı [Baba Adı], annemin adı ise [Anne Adı]."],
   ["3. Aile ve Ebeveynler", "Care este numele părinților tăi?", "Anne ve babanın adı nedir?", "Numele părinților mei sunt [Baba Adı] și [Anne Adı].", "Ebeveynlerimin adları [Baba Adı] ve [Anne Adı]."],
@@ -558,6 +567,8 @@ const SORULAR = [
   ["3. Aile ve Ebeveynler", "Povestiți despre un prieten.", "Bir arkadaşınızı anlatın.", "Am un prieten bun de la muncă și lucrăm împreună de zece ani.", "İşten iyi bir arkadaşım var, 10 yıldır birlikte çalışıyoruz."],
   ["3. Aile ve Ebeveynler", "Sunt prieteni apropiați?", "Yakın arkadaşlar mı?", "Da, sunt prieteni apropiați.", "Evet, yakın arkadaşlar."],
   ["3. Aile ve Ebeveynler", "Vă place viața de familie?", "Aile hayatını seviyor musunuz?", "Da, îmi place foarte mult viața de familie.", "Aile hayatını çok seviyorum."],
+  ["3. Aile ve Ebeveynler", "Povestiți-mi despre ea. De când o cunoașteți?", "Bana ondan bahsedin. Onu ne zamandır tanıyorsunuz?", "Este o prietenă apropiată și o cunosc de mulți ani.", "Yakın bir arkadaşımdır ve onu uzun yıllardır tanıyorum."],
+  ["3. Aile ve Ebeveynler", "Puteți descrie pe cineva din familia dumneavoastră?", "Aileden bir kişiyi anlatır mısınız?", "Mama mea este de înălțime medie, slabă, are părul șaten și ochi verzi. Este prietenoasă.", "Annem orta boylu, zayıf, kumral saçlı ve yeşil gözlüdür. Canayakındır."],
 
   ["4. Büyükbaba ve Vatandaşlık Bağı", "Cum îl cheamă pe bunicul tău?", "Büyükbabanın adı nedir?", "Pe bunicul meu îl chema [Dede Adı].", "Dedemin adı [Dede Adı] idi."],
   ["4. Büyükbaba ve Vatandaşlık Bağı", "Unde s-a născut bunicul tău?", "Büyükbaban nerede doğdu?", "Bunicul meu s-a născut în [Şehir/Köy], în România.", "Dedem Romanya'da, [Şehir/Köy]'de doğdu."],
@@ -604,6 +615,8 @@ const SORULAR = [
   ["5. Eğitim ve Dil Bilgisi", "La ce facultate ați studiat?", "Hangi fakültede okudunuz?", "Am studiat la Facultatea de Inginerie.", "Mühendislik Fakültesinde okudum."],
   ["5. Eğitim ve Dil Bilgisi", "La ce universitate?", "Hangi üniversite?", "La Universitatea din Istanbul.", "İstanbul Üniversitesinde."],
   ["5. Eğitim ve Dil Bilgisi", "Lucrați în domeniul studiat?", "Okuduğunuz alanda mı çalışıyorsunuz?", "Da, lucrez în domeniul meu de mai mulți ani.", "Evet, uzun yıllardır kendi alanımda çalışıyorum."],
+  ["5. Eğitim ve Dil Bilgisi", "Care este nivelul dumneavoastră de absolvire?", "Mezuniyet seviyeniz nedir?", "Am absolvit facultatea.", "Üniversiteden mezun oldum."],
+  ["5. Eğitim ve Dil Bilgisi", "Ce ați făcut ieri?", "Dün ne yaptınız?", "Am studiat limba română.", "Romence çalıştım."],
 
   ["6. Meslek ve Medeni Durum", "Cu ce vă ocupați?", "Ne işle meşgulsünüz?", "Sunt inginer și lucrez la o companie privată.", "Mühendisim ve özel bir şirkette çalışıyorum."],
   ["6. Meslek ve Medeni Durum", "Ce profesie aveți?", "Mesleğiniz nedir?", "De profesie sunt profesor.", "Mesleğim öğretmenlik."],
@@ -668,6 +681,7 @@ const SORULAR = [
   ["6. Meslek ve Medeni Durum", "Vă place programul?", "Programınızı seviyor musunuz?", "Uneori este greu, dar este bine.", "Bazen zor ama iyi."],
   ["6. Meslek ve Medeni Durum", "Vă place să lucrați împreună?", "Birlikte çalışmayı seviyor musunuz?", "Da, lucrăm bine împreună.", "Evet, birlikte iyi çalışırız."],
   ["6. Meslek ve Medeni Durum", "V-a plăcut domeniul?", "Alanı sevdiniz mi?", "Da, mi-a plăcut și vreau să mă dezvolt.", "Evet, sevdim ve kendimi geliştirmek istiyorum."],
+  ["6. Meslek ve Medeni Durum", "Ce ați fi devenit dacă nu ați fi fost profesoară?", "Öğretmen olmasaydınız ne olurdunuz?", "Aș fi vrut să fiu profesoară / Tot programator aș fi devenit.", "Öğretmen olmak isterdim / Yine de yazılımcı olurdum."],
 
   ["7. Çocuklar", "Ai copii?", "Çocuğun var mı?", "Da, am doi copii.", "Evet, iki çocuğum var."],
   ["7. Çocuklar", "Aveți copii?", "Çocuğunuz var mı?", "Da, am un băiat și o fată.", "Evet, bir oğlum ve bir kızım var."],
@@ -732,12 +746,30 @@ const SORULAR = [
   ["8. Romanya'ya Seyahat", "Ce ați mâncat în România?", "Romanya’da ne yediniz?", "Am mâncat mâncare tradițională și mi-a plăcut.", "Geleneksel yemekler yedim ve hoşuma gitti."],
   ["8. Romanya'ya Seyahat", "Ce orașe ați vizitat în România?", "Romanya’da hangi şehirleri gezdiniz?", "Am vizitat București și zonele centrale.", "Bükreş’i ve merkezi bölgeleri gezdim."],
   ["8. Romanya'ya Seyahat", "Ce v-a plăcut în România?", "Romanya’da neyi sevdiniz?", "Mi-au plăcut oamenii, orașele și atmosfera.", "İnsanları, şehirleri ve atmosferi sevdim."],
+  ["8. Romanya'ya Seyahat", "Ce ați făcut în vacanță?", "Tatilde neler yaptınız?", "M-am odihnit, am ieșit la plimbare și am înotat.", "Dinlendim, yürüyüşe çıktım ve yüzdüm."],
+  ["8. Romanya'ya Seyahat", "Ne puteți povesti despre o zi din vacanță?", "Tatilde bir gününüzü anlatır mısınız?", "Mă trezesc devreme dimineața, înot, iau micul dejun, particip la activități și mă odihnesc.", "Sabah erken kalkarım, yüzerim, kahvaltı yaparım, etkinliklere katılırım ve dinlenirim."],
 
   ["9. Romanya Hakkında Genel Bilgiler", "Care este capitala României?", "Romanya'nın başkenti neresidir?", "Capitala României este București.", "Romanya'nın başkenti Bükreş'tir."],
   ["9. Romanya Hakkında Genel Bilgiler", "Ce fluviu trece prin România?", "Romanya'dan hangi nehir geçer?", "Prin România trece fluviul Dunărea.", "Romanya'dan Tuna Nehri geçer."],
   ["9. Romanya Hakkında Genel Bilgiler", "Care sunt culorile drapelului României?", "Romanya bayrağının renkleri nelerdir?", "Culorile drapelului sunt albastru, galben și roșu.", "Bayrağın renkleri mavi, sarı ve kırmızıdır."],
   ["9. Romanya Hakkında Genel Bilgiler", "Ce simbolizează culorile steagului României?", "Romanya bayrağının renkleri neyi simgeler?", "Albastru simbolizează libertatea, galben dreptatea, iar roșu fraternitatea.", "Mavi özgürlüğü, sarı adaleti, kırmızı ise kardeşliği simgeler."],
   ["9. Romanya Hakkında Genel Bilgiler", "Cu ce țări se învecinează România?", "Romanya hangi ülkelerle komşudur?", "România se învecinează cu Ucraina, Republica Moldova, Bulgaria, Serbia și Ungaria.", "Romanya; Ukrayna, Moldova Cumhuriyeti, Bulgaristan, Sırbistan ve Macaristan ile komşudur."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Ce părere aveți despre România?", "Romanya hakkında ne düşünüyorsunuz?", "România este o țară foarte frumoasă. Orașele sunt bine organizate, iar natura este foarte frumoasă. În plus, este o țară dezvoltată.", "Romanya çok güzel bir ülke. Şehirleri iyi planlanmış ve doğası çok güzel. Ayrıca gelişmiş bir ülke."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Care sunt vecinii României la est, vest, nord și sud?", "Romanya’nın doğu, batı, kuzey ve güney komşuları kimlerdir?", "La est: Republica Moldova și Ucraina (și Marea Neagră). La vest: Ungaria și Serbia. La nord: Ucraina. La sud: Bulgaria.", "Doğuda: Moldova Cumhuriyeti ve Ukrayna (ve Karadeniz). Batıda: Macaristan ve Sırbistan. Kuzeyde: Ukrayna. Güneyde: Bulgaristan."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Ce mare există în România?", "Romanya’da hangi deniz var?", "Marea Neagră.", "Karadeniz."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Care sunt regiunile istorice și geografice ale României?", "Romanya’nın tarihi ve coğrafi bölgeleri hangileridir?", "Transilvania, Muntenia, Moldova, Dobrogea, Banat, Crișana, Maramureș și Oltenia.", "Transilvanya, Muntenya, Moldova, Dobruca, Banat, Crișana, Maramureş ve Oltenya."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Ce râuri importante curg prin România și unde se varsă Dunărea?", "Romanya’dan hangi önemli nehirler akar ve Tuna Nehri nereye dökülür?", "Dunărea, Oltul, Mureșul, Prutul și Siretul; Dunărea se varsă în Marea Neagră, prin Delta Dunării.", "Tuna, Olt, Mureş, Prut ve Siret; Tuna Nehri Tuna Deltası üzerinden Karadeniz’e dökülür."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Ce știți despre Delta Dunării?", "Tuna Deltası hakkında ne biliyorsunuz?", "Este una dintre cele mai mari și mai bine conservate delte din Europa și face parte din patrimoniul UNESCO.", "Avrupa’nın en büyük ve en iyi korunmuş deltalarından biridir ve UNESCO mirasının bir parçasıdır."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Cum se numesc munții din România și care este cel mai înalt vârf?", "Romanya’daki dağların adı nedir ve en yüksek zirvesi hangisidir?", "Munții Carpați; cel mai înalt vârf este Vârful Moldoveanu.", "Karpat Dağları; en yüksek zirvesi Moldoveanu Zirvesi’dir."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Ce fel de climă are România?", "Romanya’nın iklimi nasıldır?", "Are o climă temperat-continentală de tranziție, cu patru anotimpuri.", "Dört mevsimli, geçişli ılıman karasal iklime sahiptir."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Care sunt culorile drapelului Turciei?", "Türk bayrağının renkleri nelerdir?", "Culorile drapelului Turciei sunt roșu și alb.", "Türk bayrağının renkleri kırmızı ve beyazdır."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Câte râuri sunt în România, care este cel mai mare, care este cel mai mic și care este ordinea lor?", "Romanya’da kaç nehir vardır, en büyüğü hangisidir, en küçüğü hangisidir ve sıralamaları nasıldır?", "În România sunt multe râuri, printre care cele mai importante sunt Dunărea, Mureșul, Prutul și Oltul. Cel mai mare râu care trece prin România este Dunărea, iar cel mai mic depinde de râu, de exemplu un pârâu mic precum Râul Șchiopu. Ordinea celor mai mari râuri este: Dunărea, Mureșul, Prutul, Oltul.", "Romanya’da pek çok nehir vardır; en önemlileri arasında Tuna, Mureş, Prut ve Olt yer alır. Romanya’dan geçen en büyük nehir Tuna’dır, en küçüğü ise nehre bağlıdır, örneğin Şchiopu Deresi gibi küçük bir akarsudur. En büyük nehirlerin sıralaması şöyledir: Tuna, Mureş, Prut, Olt."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Care este populația României?", "Romanya’nın nüfusu kaçtır?", "Populația României este de aproximativ nouăsprezece milioane de locuitori.", "Romanya’nın nüfusu yaklaşık on dokuz milyondur."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Care este suprafața României?", "Romanya’nın yüz ölçümü kaçtır?", "Suprafața României este de aproximativ două sute treizeci și opt de mii de kilometri pătrați.", "Romanya’nın yüz ölçümü yaklaşık iki yüz otuz sekiz bin kilometrekaredir."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Ce reprezintă culorile drapelului României?", "Romanya bayrağının renkleri nelerdir ve neyi temsil eder?", "Culorile drapelului sunt albastru, galben și roșu; tradițional se asociază cu libertatea, dreptatea și fraternitatea.", "Bayrağın renkleri mavi, sarı ve kırmızıdır; geleneksel olarak özgürlük, adalet ve kardeşlikle ilişkilendirilir."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Care sunt cele mai importante orașe din România, în afară de București?", "Bükreş dışında Romanya’nın en önemli şehirleri hangileridir?", "Printre cele mai importante orașe se numără Cluj-Napoca, Iași, Timișoara, Brașov și Constanța.", "En önemli şehirler arasında Cluj-Napoca, Iași, Timișoara, Brașov ve Köstence yer alır."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Care este cel mai important port românesc la Marea Neagră?", "Romanya’nın Karadeniz’deki en önemli limanı hangisidir?", "Cel mai important port este Constanța.", "En önemli liman Köstence’dir (Constanța)."],
+  ["9. Romanya Hakkında Genel Bilgiler", "Cum se numesc subdiviziunile administrative ale României?", "Romanya’nın idari alt birimlerine ne ad verilir ve kaç tanedir?", "Subdiviziunile se numesc județe, iar în România sunt patruzeci și unu de județe, plus municipiul București.", "İdari birimlere il (județ) denir; Romanya’da kırk bir il ve Bükreş belediyesi bulunur."],
 
   ["10. Konsolosluk ve Yemin İşlemleri", "Cu ce vă pot ajuta?", "Size nasıl yardımcı olabilirim?", "Bună ziua! Am venit pentru depunerea jurământului de credință.", "İyi günler! Sadakat yemini etmek için geldim."],
   ["10. Konsolosluk ve Yemin İşlemleri", "Aveți programare?", "Randevunuz var mı?", "Da, am programare astăzi la ora [Saat].", "Evet, bugün saat [Saat]'te randevum var."],
@@ -749,6 +781,8 @@ const SORULAR = [
   ["10. Konsolosluk ve Yemin İşlemleri", "Aveți toate actele?", "Tüm evraklarınız tam mı?", "Da, am toate actele necesare la mine.", "Evet, gerekli tüm evraklar yanımda."],
   ["10. Konsolosluk ve Yemin İşlemleri", "Ce acte aveți?", "Hangi evraklarınız var?", "Am pașaportul, buletinul, certificatul de naștere și pozele.", "Pasaportum, kimliğim, doğum belgem ve fotoğraflarım var."],
   ["10. Konsolosluk ve Yemin İşlemleri", "Ce acte ați adus?", "Hangi evrakları getirdiniz?", "Am adus toate documentele cerute de consulat, inclusiv confirmarea programării.", "Randevu onayı dahil konsolosluğun istediği tüm belgeleri getirdim."],
+  ["10. Konsolosluk ve Yemin İşlemleri", "Cum vă luați rămas-bun în scris?", "Yazışmalarda nasıl veda edersiniz?", "Cu stimă.", "Saygılarımla."],
+  ["10. Konsolosluk ve Yemin İşlemleri", "Când ați depus dosarul pentru redobândire?", "Yeniden kazanmak için dosyanızı ne zaman verdiniz?", "Am depus dosarul acum doi ani.", "Dosyayı iki yıl önce verdim."],
 
   ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Când este Ziua Națională a României?", "Romanya'nın Milli Bayramı ne zamandır?", "Ziua Națională a României este pe întâi decembrie.", "Romanya'nın Milli Bayramı 1 Aralık'tır."],
   ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Care este imnul național al României?", "Romanya'nın milli marşı nedir?", "Imnul național al României este „Deșteaptă-te, române!”.", "Romanya'nın milli marşı 'Deșteaptă-te, române!' (Uyan, Rumen!)'dir."],
@@ -764,6 +798,13 @@ const SORULAR = [
   ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Cine a fost Mihai Viteazul?", "Mihai Viteazul kimdi?", "Mihai Viteazul a fost un domnitor important.", "Mihai Viteazul önemli bir hükümdardı."],
   ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Cine este președintele României?", "Romanya’nın cumhurbaşkanı kim?", "Preşedintele României este Nicuşor Dan.", "Romanya’nın cumhurbaşkanı Nicuşor Dan'dır."],
   ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Cum se numește Imnul Național al României?", "Romanya’nın milli marşı’nın adı nedir?", "Imnul Național se numește „Deșteaptă-te, române!”.", "Romanya’nın milli marşı “Deșteaptă-te, române!”dir."],
+  ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Cine au fost regii României și câți regi a avut țara?", "Romanya kralları kimlerdi ve ülkenin kaç kralı oldu?", "Regii României au fost patru și numele regilor au fost: Carol I, Ferdinand I, Carol al II-lea și Mihai I.", "Romanya kralları dört taneydi ve kralların isimleri şunlardı: I. Carol, I. Ferdinand, II. Carol ve I. Mihai."],
+  ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Câte regine a avut România, care au fost prima și ultima regină și care este ordinea lor?", "Romanya’nın kaç tane kraliçesi vardı, ilk ve son kraliçesi kimlerdi ve sıralamaları nasıldır?", "România a avut patru regine, în această ordine: Elisabeta, Maria, Elena și Ana. Prima regină a fost Elisabeta, iar ultima regină a fost Ana.", "Romanya’nın dört kraliçesi vardı ve sıralamaları şöyledir: Elisabeta, Maria, Elena ve Ana. İlk kraliçe Elisabeta, son kraliçe ise Ana’dır."],
+  ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Ce sărbătorim pe 1 Decembrie în România?", "1 Aralık’ta Romanya’da neyi kutlarız?", "Sărbătorim Ziua Națională și Marea Unire din anul o mie nouă sute optsprezece.", "1918 yılındaki Ulusal Günü ve Büyük Birlik’i kutlarız."],
+  ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Când a devenit România membră a Uniunii Europene?", "Romanya Avrupa Birliği’ne ne zaman üye oldu?", "România a devenit membră a Uniunii Europene la întâi ianuarie două mii șapte.", "Romanya, 1 Ocak 2007’de Avrupa Birliği’ne üye oldu."],
+  ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Ce sărbătorim pe 24 ianuarie în România?", "24 Ocak’ta Romanya’da neyi kutlarız?", "Sărbătorim Ziua Unirii Principatelor Române din anul o mie opt sute cincizeci și nouă.", "1859 yılındaki Romen Prensliklerinin Birliği’ni (Mica Unire) kutlarız."],
+  ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Când este Ziua Independenței României?", "Romanya Bağımsızlık Günü ne zamandır?", "Pe nouă mai.", "9 Mayıs’ta."],
+  ["11. Romanya Tarihi, Kültürü ve Sembolleri", "Când sărbătorim Ziua Drapelului Național și Ziua Limbii Române?", "Ulusal Bayrak Günü’nü ve Romence Günü’nü ne zaman kutlarız?", "Ziua Drapelului Național este pe douăzeci și șase iunie, iar Ziua Limbii Române este pe treizeci și unu august.", "Ulusal Bayrak Günü 26 Haziran’da, Romence Günü ise 31 Ağustos’tadır."],
 
   ["12. Gelecek Planları ve Vatandaşlık Sonrası", "Ce planuri aveți după obținerea cetățeniei?", "Vatandaşlığı aldıktan sonra ne gibi planlarınız var?", "Doresc să vizitez mai des România și să îmi dezvolt afacerile în Europa.", "Romanya'yı daha sık ziyaret etmek ve Avrupa'da işlerimi geliştirmek istiyorum."],
   ["12. Gelecek Planları ve Vatandaşlık Sonrası", "Intenționați să vă mutați în România?", "Romanya'ya taşınmayı düşünüyor musunuz?", "Deocamdată locuiesc în Turcia, dar pe viitor iau în considerare acest lucru.", "Şimdilik Türkiye'de yaşıyorum ama gelecekte bunu değerlendiriyorum."],
@@ -867,7 +908,14 @@ const SORULAR = [
   ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Vă place?", "Seviyor musunuz?", "Da, îmi place foarte mult.", "Evet, çok hoşuma gidiyor."],
   ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "V-a plăcut mâncarea?", "Yemekleri beğendiniz mi?", "Da, mi-a plăcut pentru că a fost gustoasă.", "Evet, lezzetli olduğu için beğendim."],
   ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "V-a plăcut orașul?", "Şehri beğendiniz mi?", "Da, mi-a plăcut orașul.", "Evet, şehri beğendim."],
-  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Vă uitați la televizor?", "Televizyon izler misiniz?", "Da, mă uit la televizor seara.", "Evet, akşamları televizyon izlerim."]
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Vă uitați la televizor?", "Televizyon izler misiniz?", "Da, mă uit la televizor seara.", "Evet, akşamları televizyon izlerim."],
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Cum este vremea azi?", "Bugün hava nasıl?", "Vremea este frumoasă / rece / ploioasă / însorită / caldă.", "Hava güzel / soğuk / yağmurlu / güneşli / sıcak."],
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Ce ați făcut aseară?", "Dün akşam ne yaptınız?", "M-am uitat la televizor acasă.", "Evde televizyon izledim."],
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Ce veți face mâine?", "Yarın ne yapacaksınız?", "Merg să o vizitez pe mama.", "Annemi ziyarete gidiyorum."],
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Ce fel de cărți vă place să citiți?", "Ne tür kitap okumaktan hoşlanırsınız?", "Îmi place să citesc cărți de istorie.", "Tarih kitapları okumaktan hoşlanırım."],
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Ce fel de filme vă place să vizionați?", "Ne tür film izlemeyi seversiniz?", "Îmi plac filmele de acțiune, polițiste și istorice.", "Aksiyon, polisiye ve tarih filmlerini severim."],
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Care este artistul dumneavoastră preferat?", "En sevdiğiniz sanatçı kim?", "Artistul turc Tarkan și artista română Dara.", "Türk sanatçı Tarkan ve Romanyalı sanatçı Dara."],
+  ["13. Günlük Hayat, Hobiler ve Yemek Kültürü", "Ce îți place să faci în timpul liber?", "Boş zamanlarında ne yapmayı seversin?", "Îmi place să citesc cărți, să merg în parc, să merg la cinema.", "Kitap okumayı, parka gitmeyi, sinemaya gitmeyi severim."]
 ];
 
 let selectedIdx = 0;
@@ -1267,9 +1315,21 @@ function speakPart(text, token) {
 async function speakTextWithPauses(rawText, statusEl) {
   stopAllSpeech();
   const myToken = speakToken;
-  const parts = rawText.split(/\[[^\]]*\]/)
+  const rawChunks = rawText.split(/\[[^\]]*\]/)
     .map(p => p.replace(/\s+/g, " ").trim())
     .filter(p => /[A-Za-zĂÂÎȘȚăâîșț0-9]/.test(p));
+  const parts = [];
+  rawChunks.forEach(chunk => {
+    if (chunk.length <= 180) {
+      parts.push(chunk);
+    } else {
+      const sub = chunk.match(/[^.;:]+[.;:]?|.+$/g) || [chunk];
+      sub.forEach(s => {
+        const clean = s.trim();
+        if (clean) parts.push(clean);
+      });
+    }
+  });
 
   if (!parts.length) return;
   const preview = parts.join("  [ ... ]  ");
